@@ -24,6 +24,7 @@ export const accessRequirements: Partial<Record<string, AccessRequirement>> = {
   "tldraw": "no-signup",
   "Fontshare": "no-signup",
   "Mozilla Observatory": "no-signup",
+  "alexi.sh Security Headers Checker": "no-signup",
   "Have I Been Pwned": "no-signup",
   "Webhook.site": "no-signup",
   "Shields.io": "no-signup",
@@ -151,6 +152,7 @@ export const freeTiers: Record<string, LocalizedFreeTier> = {
   "GitGuardian": { en: "Free: secret scanning for individual developers, up to 25 developers and 100 incidents/month.", es: "Gratis: escaneo de secretos para developers individuales, hasta 25 developers y 100 incidentes/mes." },
   "Socket": { en: "Free for open-source projects; personal GitHub protection and dependency analysis are available at no cost.", es: "Gratis para open source; la protección personal de GitHub y el análisis de dependencias no tienen coste." },
   "Mozilla Observatory": { en: "Completely free public web-security scanner with unlimited on-demand scans and no account required.", es: "Escáner público de seguridad web totalmente gratis, con análisis bajo demanda y sin necesidad de cuenta." },
+  "alexi.sh Security Headers Checker": { en: "Free web tool with no account: checks 8 response headers (HSTS, CSP, X-Frame-Options and more), gives a 0-100 score and a letter grade.", es: "Herramienta web gratis sin cuenta: revisa 8 headers de respuesta (HSTS, CSP, X-Frame-Options y más), con nota de 0 a 100 y calificación por letra." },
   "Have I Been Pwned": { en: "Pwned Passwords and basic breach lookups are free; authenticated account and domain API access is paid.", es: "Pwned Passwords y las búsquedas básicas son gratis; la API autenticada de cuentas y dominios es de pago." },
 
   "Linear": { en: "Free: unlimited members, 2 teams and 250 issues, with Slack/GitHub integrations and API access.", es: "Gratis: miembros ilimitados, 2 equipos y 250 issues, con integraciones de Slack/GitHub y API." },
