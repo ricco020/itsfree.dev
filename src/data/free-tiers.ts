@@ -28,6 +28,7 @@ export const accessRequirements: Partial<Record<string, AccessRequirement>> = {
   "Webhook.site": "no-signup",
   "Shields.io": "no-signup",
   "Smee.io": "no-signup",
+  "systemd Service Generator": "no-signup",
 }
 
 /**
@@ -186,6 +187,7 @@ export const freeTiers: Record<string, LocalizedFreeTier> = {
   "GlitchTip": { en: "Hosted free tier: 1,000 events/month (errors, uptime checks and transactions combined), unlimited projects and team members, with email and webhook alerts.", es: "Plan alojado gratis: 1.000 eventos/mes (errores, checks de uptime y transacciones en conjunto), proyectos y miembros ilimitados, con alertas por email y webhook." },
   "LogBrew": { en: "Free: 100k errors, 50 GB logs and 50M trace spans/month, 30-day retention, unlimited team members and projects. No credit card.", es: "Gratis: 100.000 errores, 50 GB de logs y 50 M de spans/mes, 30 días de retención, miembros y proyectos ilimitados. Sin tarjeta." },
   "Smee.io": { en: "Free and open source: instant webhook forwarding URL with no account or sign-up, meant for development rather than production.", es: "Gratis y open source: URL de reenvío de webhooks al instante sin cuenta ni registro, pensada para desarrollo y no para producción." },
+  "systemd Service Generator": { en: "Free: the unit file is generated in the browser with no account, sign-up or usage limit, and nothing you type is sent to a server.", es: "Gratis: el archivo de unidad se genera en el navegador sin cuenta, registro ni límite de uso, y nada de lo que escribes se envía a un servidor." },
   "Reqres": { en: "Free tier: 250 requests/day, a mock API with no sign-up, plus a free backend with full CRUD, 3 collections, 100 records and 1-day request logs.", es: "Plan gratis: 250 peticiones/día, API de prueba sin registro y un backend gratis con CRUD completo, 3 colecciones, 100 registros y 1 día de logs." },
   "Scalar": { en: "Open-source (MIT) API references and API client, free to self-host or embed; the hosted Free plan covers up to 3 APIs, 1 SDK (25 endpoints) and 1 editor.", es: "API references y cliente de API open source (MIT), gratis para autoalojar o embeber; el plan Free alojado cubre hasta 3 APIs, 1 SDK (25 endpoints) y 1 editor." },
   "Plunk": { en: "Free plan: 1,000 emails per month, unlimited contacts, automated event workflows, and full API access.", es: "Plan gratis: 1.000 emails al mes, contactos ilimitados, workflows automatizados y acceso completo a la API." },
